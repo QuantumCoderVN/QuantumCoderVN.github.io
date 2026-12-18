@@ -1,3 +1,9 @@
+# Nhu Duc DINH · Academic portfolio
+
+The current website lives in `portfolio/`. Open `portfolio/index.html` directly, or run `python -m http.server 8000 --directory portfolio` from this repository and visit `http://localhost:8000`. Edit the page and stylesheet in that directory. The deployment workflow publishes the directory to the existing GitHub Pages branch.
+
+The following documentation belongs to the previous al-folio site.
+
 # al-folio
 
 <div align="center">
