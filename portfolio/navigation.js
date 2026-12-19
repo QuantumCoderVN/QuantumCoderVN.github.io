@@ -28,19 +28,3 @@ document.addEventListener("click", event => {
 });
 window.matchMedia("(min-width: 70rem)").addEventListener("change", () => setMenu(false));
 bar.classList.add("interactive");
-
-const copyEmail = document.querySelector(".copy-email");
-const address = document.getElementById("email-address");
-const statusMessage = document.querySelector(".copy-status");
-if (navigator.clipboard?.writeText) {
-  copyEmail.hidden = false;
-  copyEmail.addEventListener("click", async () => {
-    statusMessage.textContent = "";
-    try {
-      await navigator.clipboard.writeText(address.textContent.trim());
-      statusMessage.textContent = "Copied!";
-    } catch {
-      statusMessage.textContent = "Select the email address to copy it.";
-    }
-  });
-}
