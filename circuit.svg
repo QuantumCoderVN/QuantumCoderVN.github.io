@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <g stroke="#86c6d1" stroke-width="1.5" fill="none">
+    <path d="M22 54h206l24-24h111 M22 88h217l24-24h100 M181 54v34 M392 29h106l22 22h100 M392 63h94l22 22h112"/>
+    <g fill="#173448">
+      <rect x="69" y="41" width="28" height="26" rx="3"/><rect x="126" y="75" width="28" height="26" rx="3"/>
+      <circle cx="181" cy="88" r="9"/><rect x="546" y="38" width="28" height="26" rx="3"/>
+    </g>
+    <path d="M172 88h18 M181 79v18"/>
+    <circle cx="181" cy="54" r="3.5" fill="#9adcd9"/>
+    <path d="M9 335h126l21 21h137 M9 375h109l21 21h154 M94 335v40 M363 347h192l18-18h55 M363 383h205l18-18h42 M507 347v36"/>
+    <g fill="#173448">
+      <circle cx="94" cy="375" r="9"/><circle cx="507" cy="383" r="9"/>
+      <rect x="186" y="343" width="29" height="26" rx="3"/><rect x="424" y="334" width="29" height="26" rx="3"/>
+    </g>
+    <path d="M85 375h18 M94 366v18 M498 383h18 M507 374v18"/>
+    <g fill="#9adcd9"><circle cx="94" cy="335" r="3.5"/><circle cx="507" cy="347" r="3.5"/></g>
+  </g>
+  <g font-family="monospace" font-size="16" text-anchor="middle" fill="#c6f5f0">
+    <text x="83" y="60">H</text><text x="140" y="94">Z</text><text x="560" y="57">X</text>
+    <text x="200" y="362">H</text><text x="438" y="353">S</text>
+  </g>
+</svg>

@@ -6,7 +6,10 @@
   <meta name="description" content="Academic portfolio of Nhu Duc DINH, an M1 student at Aix-Marseille Université working on superconducting quantum circuits and hybrid molecular models.">
   <title>Đinh Như Đức · Quantum engineering</title>
   <meta name="theme-color" content="#101c31">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="atom-180.png">
   <script src="navigation.js" defer></script>
+  <script src="bloch.js" defer></script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -27,7 +30,13 @@
   <main id="main">
     <section class="hero" aria-labelledby="name">
       <div class="wrap hero-inner">
-        <div class="sphere" aria-hidden="true"></div>
+        <div class="sphere">
+          <canvas hidden tabindex="0" role="img" aria-label="Rotatable Bloch sphere" aria-describedby="rotation-hint"></canvas>
+          <div class="rotation-controls" hidden>
+            <span id="rotation-hint">Drag to rotate<span class="key-hint"> or use the arrow keys</span></span>
+            <button type="button" class="spin-toggle" aria-label="Pause rotation">Ⅱ</button>
+          </div>
+        </div>
         <div class="bio">
           <div class="affiliation">
             <img src="portrait.webp" alt="Portrait of Đinh Như Đức" width="56" height="64">
