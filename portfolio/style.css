@@ -95,8 +95,17 @@ dd:last-child { margin-bottom: 0; }
 ul { padding-left: 1.3rem; }
 footer { background: var(--navy); color: #f2f6fd; }
 footer .split { border: none; }
-footer .actions { margin-top: .5rem; }
-.email { display: inline-block; font-size: clamp(1rem,2vw,1.45rem); overflow-wrap: anywhere; }
+.icon-library { position: absolute; width: 0; height: 0; overflow: hidden; }
+.link-icon { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+.profile-link, .contact-links a { gap: .55rem; }
+.contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.4rem; }
+.contact-links a { text-decoration: none; }
+.contact-links a:hover { text-decoration: underline; }
+.contact-links .link-icon { color: #a3e4da; }
+.equation { margin: 1rem 0 0; padding: .65rem 1rem; border-inline-start: 2px solid #78ada9; background: #eaf3f2; border-radius: 0 .4rem .4rem 0; width: fit-content; max-width: 100%; }
+.equation figcaption { color: var(--teal); font-size: .79rem; font-weight: 600; }
+.equation div { margin-top: .12rem; font: 1.19rem/1.6 "Cambria Math", Georgia, serif; }
+.equation sub { font-size: .68em; }
 @media (max-width: 61.999rem) {
   .interactive .menu-toggle { display: inline-flex; }
   .interactive nav { display: none; position: absolute; top: 100%; inset-inline: 0; background: var(--navy); padding: .55rem 1rem; border: 1px solid #42536a; box-shadow: 0 12px 24px #101c3120; border-radius: 0 0 8px 8px; max-height: 65vh; overflow-y: auto; }
